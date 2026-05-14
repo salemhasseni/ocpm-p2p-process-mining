@@ -19,10 +19,10 @@ This project demonstrates end-to-end process mining capability: from raw OCEL fi
 
 | Finding | Detail | Financial Impact |
 |---|---|---|
-| Duplicate Payments | 188 payment objects executed 2–5× · 239 excess executions | €1,673,000 recoverable |
-| Maverick Buying | 198 requisitions bypassed approval entirely · 21.4% of all PRs | €297,000 savings potential |
-| Lengthy Approvals | 68 SLA breaches · max 28.4 days · 41.9% of PRs have approval issues | €19,700 cost avoidance |
-| **Overall conformance** | **49.0% of all objects follow the intended process sequence** | **€1,989,700 total** |
+| Duplicate Payments | 188 payment objects executed 2–5× · 239 excess executions | €1,589,000 recoverable |
+| Maverick Buying | 198 requisitions bypassed approval entirely · 21.4% of all PRs | €228,000 savings potential |
+| Lengthy Approvals | 68 SLA breaches · max 28.4 days · 41.9% of PRs have approval issues | €14,450 cost avoidance |
+| **Overall conformance** | **49.0% of all objects follow the intended process sequence** | **€1,831,450 total** |
 
 ---
 
