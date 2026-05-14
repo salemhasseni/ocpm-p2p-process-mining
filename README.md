@@ -56,27 +56,26 @@ The report covers 8 sections plus appendix:
 ---
 
 ## Repository Contents
-ocpm-p2p-process-mining/
-│
-├── ocpm_p2p_analysis.ipynb        # Full Jupyter notebook — all code with explanations
-├── ocpm_p2p_report.html           # Self-contained HTML report — all charts embedded
-│
-├── process_map_ocdfg.png          # Full OC-DFG — all 7 object types
-├── process_map_purchase_requisition.png
-├── process_map_purchase_order.png
-├── process_map_goods_receipt.png
-├── process_map_invoice_receipt.png
-├── process_map_payment.png
-├── process_map_material.png
-├── process_map_quotation.png
-│
-├── activity_frequency_chart.png   # Event vs object count with ratio analysis
-├── cycle_time_distribution.png    # Cycle time box plots by object type
-├── bottleneck_chart.png           # Top 10 bottleneck transitions
-├── rca_maverick_buying.png        # Root cause — maverick buying
-├── rca_duplicate_payments.png     # Root cause — duplicate payments
-├── rca_lengthy_approvals.png      # Root cause — lengthy approvals
-└── priority_matrix.png            # Impact vs effort priority matrix
+
+| File | Description |
+|---|---|
+| `ocpm_p2p_analysis.ipynb` | Full Jupyter notebook — all code with explanations |
+| `ocpm_p2p_report.html` | Self-contained HTML report — all charts embedded |
+| `process_map_ocdfg.png` | Full OC-DFG — all 7 object types |
+| `process_map_purchase_requisition.png` | Purchase requisition process map |
+| `process_map_purchase_order.png` | Purchase order process map |
+| `process_map_goods_receipt.png` | Goods receipt process map |
+| `process_map_invoice_receipt.png` | Invoice receipt process map |
+| `process_map_payment.png` | Payment process map |
+| `process_map_material.png` | Material process map |
+| `process_map_quotation.png` | Quotation process map |
+| `activity_frequency_chart.png` | Event vs object count with ratio analysis |
+| `cycle_time_distribution.png` | Cycle time box plots by object type |
+| `bottleneck_chart.png` | Top 10 bottleneck transitions |
+| `rca_maverick_buying.png` | Root cause — maverick buying |
+| `rca_duplicate_payments.png` | Root cause — duplicate payments |
+| `rca_lengthy_approvals.png` | Root cause — lengthy approvals |
+| `priority_matrix.png` | Impact vs effort priority matrix |
 
 ---
 
